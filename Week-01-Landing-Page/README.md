@@ -21,7 +21,7 @@ index.html                         Semantic page content
 information.html                   Company, contact, privacy, and terms
 styles.css                         Design tokens, Flexbox, and responsive CSS
 README.md                          Project documentation
-design-system/forma/MASTER.md      Initial UI UX Pro Max recommendations
+design-system/forma/MASTER.md      Current global design system
 design-system/forma/pages/landing.md
                                    Final page-specific design decisions
 ```
@@ -39,7 +39,7 @@ The page uses **Flexbox** for its main layouts. The two-column hero and feature 
 
 The **ui-ux-pro-max** skill informed the visual direction:
 
-- `project management SaaS professional --design-system`: SaaS typography and indigo palette.
+- `project management SaaS professional --design-system`: SaaS typography and layout patterns. The final emerald palette follows the supplied project colors.
 - `minimalism professional SaaS --domain style`: Minimalism & Swiss Style, emphasizing functional layouts, white space, and high contrast.
 - `professional neutral sans --domain typography`: Minimal Swiss, using Inter for clean, neutral typography.
 
@@ -48,16 +48,18 @@ The final design uses a restrained palette:
 | Element | Choice |
 | --- | --- |
 | Typeface | Inter, with Segoe UI, Arial, and sans-serif fallbacks |
-| Background | `#fafafa` |
-| Main text | `#20212b` |
-| Supporting text | `#626371` |
-| Primary accent | `#5146c6` |
-| Light accent | `#efedf9` |
-| Footer | `#22232e` |
+| Background | `#f7faf8` |
+| Main text | `#172c25` |
+| Supporting text | `#51675d` |
+| Primary accent | `#047857` |
+| Primary hover | `#065f46` |
+| Animated glow | `#86d7b3` |
+| Light accent | `#e7f5ed` |
+| Footer | `#142e25` |
 | Maximum content width | 1184px |
 | Spacing | Multiples of 4px and 8px |
 
-The page-specific reference in `design-system/forma/pages/landing.md` takes priority over the initial generated master. The final design omits heavy motion, carousels, rotated panels, floating cards, and repetitive sections. CSS is organized by section with one declaration per line.
+The current palette and typography are documented in `design-system/forma/MASTER.md`; page-specific layout and motion decisions are recorded in `design-system/forma/pages/landing.md`. The final design omits heavy motion, carousels, rotated panels, floating cards, and repetitive sections. CSS is organized by section with one declaration per line.
 
 The compact layout uses a 64px desktop navbar inside an inset frame, a 48px maximum hero heading, 32–44px section spacing, and 18–20px feature-card padding. Body text stays at 16px for readability, and buttons retain a minimum 44px height.
 
@@ -65,7 +67,7 @@ The compact layout uses a 64px desktop navbar inside an inset frame, a 48px maxi
 
 Reviewed the published examples in [Watermelon UI](https://ui.watermelon.sh/) as design references, then implemented original HTML and CSS suited to Forma:
 
-- [Hero 22](https://ui.watermelon.sh/block/hero-22): calm composition, compact navigation, and small calls to action. Forma keeps its indigo palette and Inter typeface.
+- [Hero 22](https://ui.watermelon.sh/block/hero-22): calm composition, compact navigation, and small calls to action. Forma keeps its emerald palette and Inter typeface.
 - [Shimmer Button](https://ui.watermelon.sh/animated-components/shimmer-button): subtle hover feedback, adapted as a gentle hover shine and short color/shadow transitions. The shine is pointer-hover feedback, with no automatic loop.
 - [Onboarding Checklist](https://ui.watermelon.sh/animated-components/onboarding-checklist): clear progress and completion feedback, adapted to the existing illustrative task list.
 - [Feature 3](https://ui.watermelon.sh/block/feature-3), [Navbar 3](https://ui.watermelon.sh/block/navigation-3), and [Footer 1](https://ui.watermelon.sh/block/footer-1): component grouping and navigation structure.
@@ -76,7 +78,7 @@ Visual refinements include a faint technical grid with a finite aurora backgroun
 
 UI UX Pro Max guides the existing design system and accessibility; Emil Design Engineering informs the stagger, short hover feedback, and custom easing; Apple Design informs restrained depth and immediate interaction feedback.
 
-- The indigo/lavender/soft-blue aurora plays once for 4.8 seconds, then stays still.
+- The emerald and soft-mint aurora plays once for 4.8 seconds, then stays still.
 - The ambient preview glow plays once for 4.2 seconds.
 - The hero heading, description, buttons, and preview enter in a short stagger; the last entrance finishes at 940ms.
 - The technical grid remains static. Background and entrance keyframes animate only transform and opacity, not layout, filters, or gradient positions.

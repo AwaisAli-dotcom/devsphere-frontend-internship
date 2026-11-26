@@ -1,6 +1,6 @@
 ﻿# Forma landing page — final design direction
 
-This page-specific reference overrides the original generated MASTER.md.
+This page-specific reference refines the current emerald design system in MASTER.md.
 
 ## Verified UI UX Pro Max matches
 
@@ -17,16 +17,17 @@ Keep the page compact: a 64px desktop navbar inside an inset frame, a 48px maxim
 
 | Token | Value |
 | --- | --- |
-| Background | #fafafa |
+| Background | #f7faf8 |
 | Surface | #ffffff |
-| Text | #20212b |
-| Muted text | #626371 |
-| Accent | #5146c6 |
-| Accent hover | #4035a6 |
-| Accent surface | #efedf9 |
-| Border | #e4e4e9 |
-| Footer | #22232e |
-| Footer secondary text | #bfc0cd |
+| Text | #172c25 |
+| Muted text | #51675d |
+| Accent | #047857 |
+| Accent hover | #065f46 |
+| Accent surface | #e7f5ed |
+| Animated glow | #86d7b3 |
+| Border | #dce8e1 |
+| Footer | #142e25 |
+| Footer secondary text | #bad0c4 |
 | Typeface | Inter; Segoe UI, Arial, and sans-serif fallbacks |
 | Content width | Maximum 1184px, adaptive side gutters |
 | Card radius | 12px |
@@ -44,10 +45,10 @@ The footer has a short brand introduction and three compact link groups: Product
 
 Reviewed the official Watermelon descriptions for [Hero 22](https://ui.watermelon.sh/block/hero-22), [Feature 3](https://ui.watermelon.sh/block/feature-3), [Navbar 3](https://ui.watermelon.sh/block/navigation-3), [Footer 1](https://ui.watermelon.sh/block/footer-1), [Shimmer Button](https://ui.watermelon.sh/animated-components/shimmer-button), and [Onboarding Checklist](https://ui.watermelon.sh/animated-components/onboarding-checklist). These are inspiration sources; their React/Tailwind implementations are not project dependencies.
 
-- Preserve Forma branding, Inter, indigo accents, concise copy, and four primary page areas.
+- Preserve Forma branding, Inter, emerald accents, concise copy, and four primary page areas.
 - Use an inset navbar with light border/shadow and soft hover surfaces.
 - Keep the hero columns bounded to 480px and 460px, with a 40px desktop gap.
-- Use a static masked technical grid and indigo/lavender/soft-blue aurora behind the hero. The aurora plays once and settles within 4.8 seconds.
+- Use a static masked technical grid and emerald and soft-mint aurora behind the hero. The aurora plays once and settles within 4.8 seconds.
 - Use layered preview surfaces, a compact project icon, and clear static task rows.
 - Use subtle inset button highlights, a pointer-hover shine, and short color, border, and shadow feedback.
 - Retain the 4px feature-card lift and 200ms transition on fine hover pointers only.
@@ -67,6 +68,6 @@ Use UI UX Pro Max for structure and accessibility, Emil Design Engineering for d
 - Keep content visible by default and enable entrances only under prefers-reduced-motion: no-preference. Finish entrances immediately on keyboard focus without changing the animation name.
 - Clip only the background decoration; preserve content and focus-outline bounds.
 - Button shine is a hover transition, not an infinite animation, and is disabled for touch/reduced motion/keyboard focus.
-- Use stronger hero body text (#4b4d60) against the colored mesh; keep original typography, layout, content, and all footer links.
+- Use stronger hero body text (#344f42) against the colored mesh; keep original typography, layout, content, and all footer links.
 
 No automatic decorative motion may exceed five seconds. No new marketing sections, libraries, or runtime JavaScript.
